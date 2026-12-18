@@ -1,9 +1,4 @@
 """Пунктуальность рейсов из Нью-Йорка, 2013 год.
-Установка: python -m pip install numpy pandas scipy matplotlib
-Запуск: python flights.py
-flights.csv — выборка столбцов из открытого набора nycflights13.
-https://vincentarelbundock.github.io/Rdatasets/csv/nycflights13/flights.csv
-Дата собрана из year, month, day. Исходные строки сохранены.
 """
 
 from pathlib import Path
