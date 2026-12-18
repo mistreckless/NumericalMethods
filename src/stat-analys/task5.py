@@ -24,7 +24,6 @@ def read_data(name):
 
 
 def samples(name):
-    # Число наблюдений в группах разное, пропуски в конце столбцов не учитываем.
     return [
         np.array([float(x) for x in col if x.strip()])
         for col in zip(*read_data(name), strict=True)
@@ -50,7 +49,6 @@ med = np.array([row[1:] for row in drug], dtype=float)
 
 
 def number(value):
-    # В исходной таблице для Гаити в графе лет обучения записана дата.
     try:
         return float(value)
     except ValueError:
